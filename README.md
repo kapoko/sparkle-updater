@@ -13,7 +13,7 @@ In `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/kapoko/sparkle-updater", branch: "main")
+    .package(url: "https://github.com/kapoko/sparkle-updater", from: "0.1.1")
 ],
 targets: [
     .executableTarget(
@@ -61,7 +61,7 @@ If this key is missing, updates stay unavailable.
 
 ## Local development without changing `Package.swift`
 
-Keep your app dependency as URL+branch, then temporarily point it at a local checkout:
+Keep your app dependency as URL+version, then temporarily point it at a local checkout:
 
 ```bash
 swift package edit sparkle-updater --path ../sparkle-updater
