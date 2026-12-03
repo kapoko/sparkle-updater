@@ -10,7 +10,7 @@ let package = Package(
     .library(name: "SparkleUpdater", targets: ["SparkleUpdater"])
   ],
   dependencies: [
-    .package(url: "https://github.com/sparkle-project/Sparkle", from: "2.9.4")
+    .package(url: "https://github.com/sparkle-project/Sparkle", from: "2.10.1")
   ],
   targets: [
     .target(
